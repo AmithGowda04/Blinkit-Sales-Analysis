@@ -1,6 +1,9 @@
 # Blinkit Sales Analysis Dashboard  
 
-### Dashboard Link: [Provide Power BI link here if published]  
+### Dashboard 
+<img width="1278" height="781" alt="image" src="https://github.com/user-attachments/assets/70b8308d-ec42-4c5c-a8a8-8746e798362a" />
+
+
 
 ## Problem Statement  
 This dashboard enables Blinkit to monitor and analyze its **sales performance, customer satisfaction, and inventory distribution** across outlets. It provides actionable insights on total revenue, average sales per item, customer ratings, and outlet performance, helping management optimize product availability, pricing, and outlet efficiency.
@@ -38,7 +41,8 @@ This dashboard enables Blinkit to monitor and analyze its **sales performance, c
 
 ## Snapshot of Dashboard  
 
-*(Include image or screenshot of your Blinkit dashboard here for documentation.)*  
+<img width="1278" height="781" alt="image" src="https://github.com/user-attachments/assets/00b12207-6e53-4025-871c-a8677c982302" />
+
 
 ---
 
@@ -102,3 +106,10 @@ This dashboard enables Blinkit to monitor and analyze its **sales performance, c
 - Increase promotions for **low-performing categories** like seafood and breakfast items.  
 - Analyze post-2018 dip to improve outlet performance trends.  
 - Maintain high average ratings to support customer retention while optimizing pricing in high-performing outlets.  
+
+
+
+
+
+
+Portfolio: https://amithgowda.netlify.app/
